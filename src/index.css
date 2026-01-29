@@ -1,0 +1,76 @@
+
+/* URL IMPORTS (SUCH AS FONT IMPORTS) SHOULD BE KEPT ABOVE TAILWIND IMPORTS - DO NOT DELETE THIS COMMENT */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&family=Pinyon+Script&display=swap');
+
+/* PLEASE NOTE: THESE TAILWIND IMPORTS SHOULD NEVER BE DELETED - DO NOT DELETE THIS COMMENT */
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+/* DO NOT DELETE THESE TAILWIND IMPORTS, OTHERWISE THE STYLING WILL NOT RENDER AT ALL - DO NOT DELETE THIS COMMENT */
+
+:root {
+  --millennial-pink: #F5C6D0;
+  --millennial-pink-light: #FFF0F3;
+  --millennial-pink-dark: #E8A0B0;
+  --cream: #FFF8F0;
+  --cream-alt: #FFFAF5;
+  --rose-gold: #B76E79;
+  --gold: #D4AF37;
+}
+
+body {
+  background-color: var(--cream);
+  color: #4A4A4A;
+  overflow-x: hidden;
+}
+
+.font-pinyon {
+  font-family: 'Pinyon Script', cursive;
+}
+
+.font-cormorant {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.font-montserrat {
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--cream);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--rose-gold);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--millennial-pink-dark);
+}
+
+/* Striped Background Utility */
+.bg-striped {
+  background-image: repeating-linear-gradient(
+    45deg,
+    var(--millennial-pink-light),
+    var(--millennial-pink-light) 10px,
+    var(--cream-alt) 10px,
+    var(--cream-alt) 20px
+  );
+}
+
+.bg-striped-vertical {
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(245, 198, 208, 0.1),
+    rgba(245, 198, 208, 0.1) 40px,
+    transparent 40px,
+    transparent 80px
+  );
+}
